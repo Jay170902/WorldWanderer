@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="FlightSearchTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2025-10-19T03:35:34.150Z" hostname="ASUS" time="0.153">
+  <properties/>
+  <testcase name="cond1_totalPassengers_bounds()" classname="FlightSearchTest" time="0.092"/>
+  <testcase name="cond8_return_not_before_departure()" classname="FlightSearchTest" time="0.002"/>
+  <testcase name="cond4_children_per_adult_bounds()" classname="FlightSearchTest" time="0.003"/>
+  <testcase name="allValid_four_combinations()" classname="FlightSearchTest" time="0.004"/>
+  <testcase name="cond9_seat_class_values()" classname="FlightSearchTest" time="0.002"/>
+  <testcase name="cond5_infants_per_adult_bounds()" classname="FlightSearchTest" time="0.004"/>
+  <testcase name="cond7_strict_date_validation()" classname="FlightSearchTest" time="0.003"/>
+  <testcase name="cond6_departure_not_past()" classname="FlightSearchTest" time="0.004"/>
+  <testcase name="cond10_emergency_row_only_economy()" classname="FlightSearchTest" time="0.003"/>
+  <testcase name="cond2_children_in_emergency_or_first_invalid()" classname="FlightSearchTest" time="0.003"/>
+  <testcase name="cond3_infants_in_emergency_or_business_invalid()" classname="FlightSearchTest" time="0.003"/>
+  <testcase name="cond11_airports_valid_and_distinct()" classname="FlightSearchTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
